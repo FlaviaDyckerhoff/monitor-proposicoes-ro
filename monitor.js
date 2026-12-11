@@ -222,7 +222,7 @@ function clientesPorKeyword(p) {
 }
 
 function escapeHtml(value) {
-  return String(value || '')
+  return require('./email_text_js').decodeHtmlText(String(value || ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -267,7 +267,7 @@ function renderizarEmentaEmail(p) {
 }
 
 function mlEscapeHtmlClienteDestaque(valor) {
-  return String(valor ?? '')
+  return require('./email_text_js').decodeHtmlText(String(valor ?? ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -566,7 +566,7 @@ function radar03SemNovidadeUrl() {
 }
 
 function radar03Escape(valor) {
-  return String(valor ?? '')
+  return require('./email_text_js').decodeHtmlText(String(valor ?? ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
